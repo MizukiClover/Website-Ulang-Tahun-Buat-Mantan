@@ -180,7 +180,7 @@ Semua perubahan utama dapat dilakukan tanpa mengubah arsitektur website.
 Buka [`index.html`](./index.html), lalu cari teks berikut:
 
 ```text
-Firda Faeza
+Faeza
 Eza
 Ezaaa
 8 Juli

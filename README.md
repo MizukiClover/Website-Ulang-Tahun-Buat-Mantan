@@ -1,4 +1,4 @@
-# Untuk Eza — Website Ulang Tahun Interaktif
+# Template Website Buat Ulang Tahun Mantan
 
 <p align="center">
   <img
@@ -30,10 +30,10 @@
 
 ## Deskripsi
 
-**Untuk Eza** adalah microsite ulang tahun bergaya editorial-romantis yang
-dibuat sebagai hadiah digital personal. Pengunjung diajak membuka pesan,
-melihat rangkaian harapan baik, lalu membaca surat panjang dalam tampilan
-seperti kertas fisik.
+**Template Website Buat Ulang Tahun Mantan** adalah microsite bergaya
+editorial-romantis yang dapat dipersonalisasi menjadi hadiah ulang tahun
+digital. Penerima diajak membuka pesan, melihat rangkaian harapan baik, lalu
+membaca surat panjang dalam tampilan seperti kertas fisik.
 
 Proyek ini dibuat hanya dengan HTML, CSS, dan JavaScript vanilla. Tidak ada
 framework, database, akun pengguna, proses build, atau dependency aplikasi.
